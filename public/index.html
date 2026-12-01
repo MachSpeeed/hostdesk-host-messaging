@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f3">
+    <meta name="description" content="A thoughtful, human-reviewed message workspace for fictional vacation hosts.">
+    <title>HostDesk — thoughtful hosting, one thread at a time</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="#top"><span class="brand-mark">H</span><span>hostdesk<span class="brand-dot">.</span></span></a>
+      <div class="property-label">HOST WORKSPACE</div>
+      <button class="property-switch"><span class="property-thumb">⌂</span><span><b>Cedar House</b><small>Big Bear Lake, CA</small></span><span class="switch-chevron">⌄</span></button>
+      <nav aria-label="Main navigation" class="side-nav">
+        <a class="side-link active" href="#inbox"><span>✉</span> Inbox <b class="nav-count" id="nav-count">3</b></a>
+        <a class="side-link" href="#messages"><span>▤</span> All messages</a>
+        <a class="side-link" href="#saved-replies"><span>◇</span> Saved replies</a>
+      </nav>
+      <div class="sidebar-note"><span>✳</span><div><b>Good hosting is personal.</b><p>Let useful tools handle the busywork so you can focus on the guest.</p></div></div>
+      <div class="sidebar-bottom"><div class="profile"><span class="host-avatar">JM</span><span><b>Jamie Morgan</b><small>Property host</small></span><button aria-label="Profile menu">•••</button></div><span class="demo-label">SYNTHETIC DEMO DATA</span></div>
+    </aside>
+    <main class="app" id="top">
+      <header class="topbar"><div class="crumb">Cedar House <span>/</span> Inbox</div><div class="top-actions"><span class="connection"><i></i> Demo workspace</span><button class="help-button" aria-label="Help">?</button><span class="top-host">JM</span></div></header>
+      <div class="inbox-shell" id="inbox">
+        <section class="thread-list" id="messages">
+          <div class="inbox-title"><div><div class="eyebrow">YOUR GUESTS, ALL IN ONE PLACE</div><h1>Inbox <span id="thread-total">6</span></h1></div><button class="compose-button" id="compose-button" aria-label="Compose a message">＋</button></div>
+          <div class="search-box"><span>⌕</span><input id="thread-search" type="search" placeholder="Search messages" aria-label="Search messages"><kbd>⌘ K</kbd></div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter conversations"><button class="filter-tab selected" data-filter="all" role="tab">All <span>6</span></button><button class="filter-tab" data-filter="needs-reply" role="tab">Needs reply <span id="needs-count">3</span></button><button class="filter-tab" data-filter="archived" role="tab">Archived</button></div>
+          <div class="thread-items" id="thread-items"></div>
+          <div class="list-footnote"><span>●</span> Sample conversations · No messages are sent</div>
+        </section>
+
+        <section class="conversation" id="conversation">
+          <div id="conversation-content"></div>
+        </section>
+
+        <aside class="guest-panel" id="guest-panel"></aside>
+      </div>
+      <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">H</span><span>hostdesk<span class="brand-dot">.</span></span></a><span>Independent portfolio demo · Not affiliated with Airbnb</span><span>AI replies require human review</span></footer>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
