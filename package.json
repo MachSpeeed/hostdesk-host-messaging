@@ -1,0 +1,9 @@
+{
+  "name": "hostdesk-host-messaging",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A human-reviewed messaging workspace for fictional hosts and guests.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
